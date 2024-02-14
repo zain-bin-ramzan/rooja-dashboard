@@ -3,9 +3,9 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "tsc && vite build",
+    "build": "node init && tsc && vite build",
     "coverage": "vitest run --coverage",
-    "dev": "vite --port 8081",
+    "dev": "node init && vite --port 8081",
     "preview": "vite preview",
     "test": "vitest",
     "test:ui": "vitest --ui"
